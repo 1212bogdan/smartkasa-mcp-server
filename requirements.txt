@@ -1,0 +1,17 @@
+# SmartKasa MCP Server - Production Dependencies
+# Python 3.10+ required
+
+# Core MCP Protocol
+mcp>=1.0.0
+
+# Async HTTP Client with HTTP/2 support
+httpx[http2]>=0.27.0
+
+# For SSE transport (remote/server deployment)
+starlette>=0.27.0
+uvicorn>=0.31.0
+
+# Optional: For development and testing
+# pytest>=8.0.0
+# pytest-asyncio>=0.23.0
+# python-dotenv>=1.0.0

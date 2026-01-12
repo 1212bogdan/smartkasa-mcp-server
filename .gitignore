@@ -1,0 +1,32 @@
+# SmartKasa MCP Server
+
+# Dependencies
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Distribution
+dist/
+build/
+*.egg-info/
